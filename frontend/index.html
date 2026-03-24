@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💰 Mi Control de Gastos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>💰 Control de Gastos y Presupuestos</h1>
+
+        <div class="balance">
+            <h2>Balance Total: <span id="total-balance">$0.00</span></h2>
+            <p>Ingresos: <span id="total-ingresos">$0.00</span> | Egresos: <span id="total-egresos">$0.00</span></p>
+        </div>
+
+        <form id="movement-form" class="form-container">
+            <select id="type" required>
+                <option value="ingreso">💰 Ingreso</option>
+                <option value="egreso">💸 Egreso</option>
+            </select>
+            <input type="text" id="category" placeholder="Categoría (ej: Comida, Salario)" required>
+            <input type="number" id="amount" placeholder="Monto" step="0.01" required>
+            <input type="date" id="date" required>
+            <button type="button" id="add-movement-btn" class="btn-add">➕ Agregar Movimiento</button>
+        </form>
+
+        <div class="filters">
+            <label>📅 Filtrar por mes:</label>
+            <input type="month" id="month-filter">
+        </div>
+
+        <div class="actions">
+            <button id="delete-last-btn" class="btn-delete-last">🗑️ Eliminar Último</button>
+            <button id="delete-all-btn" class="btn-delete-all">⚠️ Eliminar Todos (Crear Backup)</button>
+        </div>
+
+        <div class="table-container">
+            <h3>📋 Historial de Movimientos</h3>
+            <table id="movements-table">
+                <thead>
+                    <tr>
+                        <th>Fecha</th>
+                        <th>Categoría</th>
+                        <th>Tipo</th>
+                        <th>Monto</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Los movimientos se cargarán aquí dinámicamente -->
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

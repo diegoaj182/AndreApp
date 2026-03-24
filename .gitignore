@@ -1,0 +1,29 @@
+# .gitignore
+
+# Base de datos
+backend/instance/
+*.db
+*.db.gz
+
+# Variables de entorno
+.env
+*.env
+
+# Archivos de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Backups locales
+backend/backups/
+
+# Editor de texto
+.vscode/
+.idea/
+*.sublime-*
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
