@@ -4,7 +4,7 @@
 // ¡CAMBIA ESTA URL CUANDO DESPLEGUES EN EC2!
 // Para pruebas locales: const API_BASE_URL = "http://127.0.0.1:5000";
 // Para EC2: const API_BASE_URL = "http://<TU-IP-PUBLICA-EC2>:5000";
-const API_BASE_URL = "http://127.0.0.1:5000";
+const API_BASE_URL = "http://100.55.87.205:5000";
 
 // --- FUNCIONES DE AYUDA PARA LLAMAR A LA API ---
 async function apiCall(endpoint, method = 'GET', body = null) {
